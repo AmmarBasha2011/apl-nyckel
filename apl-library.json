@@ -1,0 +1,20 @@
+{
+  "name": "nyckel",
+  "package": "nyckel",
+  "version": "1.0.0",
+  "title": "مكتبة nyckel للغة APL",
+  "description": "مكتبة nyckel للغة APL. كلمات عربية للغة APL تلف حزمة nyckel.",
+  "entry": "nyckel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nyckel"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nyckel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nyckel"
+}
